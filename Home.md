@@ -1,112 +1,78 @@
-🎯 Welcome to the tag-api Wiki
-This backend feature list outlines the business logic and infrastructure powering the Twisted Artists Guild platform—from artist commerce and accounting to event management and community governance.
+# 🧰 Backend Features Overview — `tag-api`
 
-💼 Business Tools Overview
-💳 Payment System
-Accept online payments, in-person swipe/tap, and record manual transactions.
+This document outlines the backend logic, business tooling, and infrastructure planned for the Twisted Artists Guild API.
 
-Default 6.5% processing fee (configurable, capped at 10%).
+---
 
-Supports multiple payment vendors (Stripe preferred, fallback enabled).
+## 💳 Payments & Sales Tracking
 
-POS support for tabletop cash drawers and handheld devices.
+- Accept online payments, in-person tap/swipe, and cash/manual entry.
+- Flat 6.5% transaction fee (configurable; board-approved cap at 10%).
+- Support for multiple vendors (Stripe prioritized, fallback enabled).
+- POS compatibility: tabletop cash drawers and mobile devices.
+- Smart form UX tailored for neurodivergent creators.
+- Double-entry system via external accounting API (no reinventing wheels).
 
-Smart form design optimized for neurodiverse users.
+---
 
-External accounting API integration (double-entry standard).
+## 📦 Cost & Margin Estimator
 
-📦 Cost & Margin Calculator
-Track material & labor costs (line-item breakdown).
+- Detailed line-item material and labor tracking.
+- Solo pay rates and team-based hourly breakdowns.
+- Packaging and shipping cost estimates (with pickup discount logic).
+- Profit goal inputs (min/max range or percentage targets).
+- Artist Suggested Retail Price (ASRP) calculator.
+- Guild pricing overrides to optimize value, reach, and delivery.
+- Option to allocate profit % to the Artist Member Stock Purchase Plan (AMSPP).
 
-Support solo and collaborative pay rates.
+---
 
-Estimate packaging/shipping costs, including pickup discount logic.
+## 🧾 Accounting & Compliance
 
-Target profit range input (fixed or percentage).
+- Mileage and business expense tracking via GPS and OCR.
+- Budgeting tools for solo artists and multi-employee collectives.
+- Inventory management and asset logs.
+- Timesheets, payroll, invoices, deposits, payments, receipts.
+- Artist-client contract builder with term negotiation workflow.
+- Unified double-entry ledger across multiple e-commerce sources.
 
-Calculate Artist Suggested Retail Price (ASRP).
+---
 
-Guild-controlled dynamic final price optimization.
+## 📂 Project & Event Management
 
-Optional profit withholding for quarterly AMSPP contributions.
+- Project management system: comms, milestones, progress, auto-contracts.
+- Event management workflows with:
+  - Interactive venue map overlays
+  - Vendor zones, restrooms, bar, stage
+  - Public/staff pins for real-time announcements
 
-🚗 Mileage & Expense Tracking
-GPS & OCR-powered receipt parsing.
+---
 
-Auto-suggestions with user confirmation.
+## 📣 CRM & Marketing
 
-Centralized expense dashboard per artist account.
+- CRM vendor integration to unify multiple social media accounts.
+- Dashboard for engagement tracking, DM responses, follow-ups.
+  - *Design constraint*: future LLM agent to auto-reply on behalf of artists.
+- Marketing campaign support:
+  - Push posts and videos to FB, IG, TT, X, Google Ads
+  - Target demographic tools, budget controls
+  - AI-assisted copywriting (future)
+  - Guild co-funding for independent artist campaigns
 
-🧾 Accounting & Financials
-Budgeting tools for solo artists and organizations.
+---
 
-Unified journal system via external vendor API.
+## 🗳️ Governance & Cooperative Features
 
-Import transactions from other platforms and cash records.
+- Stockholder petition system for board proposals.
+- Voting engine tied to verified artist stock accounts via external API.
+- Board-driven initiatives with opt-in approval workflows.
 
-Invoices, deposits, payments, receipts workflow.
+---
 
-Timesheet logging and payroll management.
+## 📊 Insights & Editorial Tools
 
-📑 Contracts
-Smart contract generator for commissions and event agreements.
+- Conversion dashboard for artists and the guild.
+- Blog for legal/incorporation best practices.
+- News publishing system for features and public-facing stories.
 
-Schedule negotiation between artists and clients.
-
-📆 Management Workflows
-📁 Project Management
-Milestones, team communications, performance metrics.
-
-Contract binding per project stage.
-
-Generalized artist- and gig-friendly workflow design.
-
-🎤 Event Management
-Map-based event venue display with overlays (stages, restrooms, vendor zones).
-
-Location-specific announcement pins (public or staff view).
-
-💬 CRM & Marketing
-📇 Customer Relationship Management
-Vendor integration for dashboard across social accounts.
-
-Social media unification with artist/member account.
-
-Stretch: LLM-generated auto-replies to social DMs (design constraint only).
-
-📢 Advertising Campaigns
-Push campaigns to major platforms: FB, IG, TT, X, Google Ads.
-
-Artist-configured target demographics.
-
-Budget & duration scheduling.
-
-Future AI copywriting tool for campaign generation.
-
-Guild sponsorship capability for artist-led campaigns.
-
-🗳️ Governance Features
-🏛 Board & Stockholder Relations
-Petition system for shareholder voting proposals.
-
-External stock API to validate ownership and voting rights.
-
-Stockholder-exclusive vote weighting linked to artist accounts.
-
-Board-led initiatives with approval workflows.
-
-📊 Analytics & Editorial
-📊 Dashboard Metrics
-Traffic, conversion, sales tracking.
-
-Artist-specific and guild-level insights.
-
-📰 Blog & Legal Support
-Artist support for business incorporation and compliance.
-
-Advice and best practices from senior artist members.
-
-🗞 News Publishing
-Editable article CMS for featuring artists and projects.
-
-Separate editorial track from blog with public-facing stories.
+---

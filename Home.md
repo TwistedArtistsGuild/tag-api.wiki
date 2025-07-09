@@ -22,10 +22,10 @@ This document outlines the backend logic, business tooling, and infrastructure p
 - Packaging and shipping cost estimates (with in-person pickup discount logic).
 - Profit goal inputs (min/max range or percentage targets).
 - Artist Suggested Retail Price (ASRP) calculator. 
--- Considering variable pricing model based on trends. 
+  - Considering variable pricing model based on trends. 
 - Guild pricing overrides to optimize value, reach, and delivery.
 - Option to allocate profit % to the Artist Member Stock Purchase Plan (AMSPP). 
--- (Requires legal review, will be backlogged until completed)
+  - (Requires legal review, will be backlogged until completed)
 
 ---
 

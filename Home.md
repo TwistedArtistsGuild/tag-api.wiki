@@ -10,7 +10,7 @@ This document outlines the backend logic, business tooling, and infrastructure p
 - Flat 6.5% transaction fee (configurable; board-approved cap at 10%).
 - Support for multiple vendors (Stripe prioritized, fallback enabled).
 - POS compatibility: tabletop cash drawers and mobile devices.
-- Smart form UX tailored for neurodivergent creators.
+- Smart form UX meant to accommodate all creators.
 - Double-entry system via external accounting API (no reinventing wheels).
 
 ---
@@ -19,11 +19,13 @@ This document outlines the backend logic, business tooling, and infrastructure p
 
 - Detailed line-item material and labor tracking.
 - Solo pay rates and team-based hourly breakdowns.
-- Packaging and shipping cost estimates (with pickup discount logic).
+- Packaging and shipping cost estimates (with in-person pickup discount logic).
 - Profit goal inputs (min/max range or percentage targets).
-- Artist Suggested Retail Price (ASRP) calculator.
+- Artist Suggested Retail Price (ASRP) calculator. 
+-- Considering variable pricing model based on trends. 
 - Guild pricing overrides to optimize value, reach, and delivery.
-- Option to allocate profit % to the Artist Member Stock Purchase Plan (AMSPP).
+- Option to allocate profit % to the Artist Member Stock Purchase Plan (AMSPP). 
+-- (Requires legal review, will be backlogged until completed)
 
 ---
 
